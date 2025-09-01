@@ -30,7 +30,29 @@ a, .btn-link {
     border-top: none;
     border-right: none;
     border-left: none;
-    outline: none;    
+    outline: none;
+    width: 600px;
+}
+
+.helpbox {
+    color: antiquewhite;
+    background-color: black;
+    border: 2px;
+    border-color: white;
+    border-style: groove;    
+    width: 170px;
+    position: fixed;
+    top: 10px;
+    right: 10px;
+}
+
+.maintext {
+    color: antiquewhite;
+    background-color: black;
+    border: 2px;
+    width: 600px;
+    position: fixed;
+    top: 0;    
 }
 
 .content {

@@ -23,4 +23,9 @@ public class StateService : IStateService
     public async Task<State> GetInputState() => _currentState;
 
     public async Task SetInputState(State state) => _currentState = state;
+
+    public StateService()
+    {
+        _currentState = State.WaitingForCommand;
+    }
 }

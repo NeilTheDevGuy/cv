@@ -5,5 +5,6 @@ public enum Room
     Lobby,
     Profile,
     WorkHistory,
-    Contact    
+    Contact,
+    Chat
 }

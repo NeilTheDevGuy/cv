@@ -1,0 +1,6 @@
+@GptProxy_HostAddress = http://localhost:5204
+
+GET {{GptProxy_HostAddress}}/gptproxy/
+Accept: application/json
+
+###

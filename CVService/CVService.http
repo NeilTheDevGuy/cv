@@ -1,0 +1,6 @@
+@CVService_HostAddress = http://localhost:5290
+
+GET {{CVService_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

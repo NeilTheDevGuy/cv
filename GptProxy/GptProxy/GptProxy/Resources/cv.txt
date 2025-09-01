@@ -1,0 +1,68 @@
+﻿Neil Drinkall
+Highly experienced Senior Software Engineer and Team Lead
+
+Neil has over 20 years of experience in software engineering, working in a diverse range of companies and industries.
+
+Neil is well-versed in Agile methodologies and has plenty of experience of being a Scrum Master - ensuring that teams prioritise and deliver their work accordingly, managing backlogs, refining stories, and running retrospectives.
+
+Neil is experienced in the following technologies: C#, .Net, Distributed Systems, Event-Driven Systems, SQL, Azure, and many more.
+
+Neil has led software engineering teams, and has line-management experience. He is experienced in dealing with stakeholders at all levels.
+
+Employment History:
+
+Global Relay - October 2022 to Present
+Global Relay are a leading supplier of communications archiving and compliance solutions, mainly to the Finance industry.
+Employed as a Senior Software Engineer
+Working within the IAM business function, delivering performant, secure solutions as part of a team of several people. 
+Neil is the Scrum Master for the team and runs all meetings and ceremonies and manages the backlog.
+Neil creates technical designs, and works closely with the Product Owner and Test Lead to create backlogs of work for new projects.
+Neil sits on and contributes to the architecture committee.
+Neil usually takes the technical point-person role for both new functionality and production issues.
+Notable techologies are: C#, SQL Server, Ext JS, Kafka, Jenkins.
+
+Plum Guide - July 2019 - October 2022
+Plum Guide are a provider of high-quality, vetted short-stay home rentals.
+Employed as a Senior Software Engineer, promoted to Team Lead
+Team lead of the Integrations team. Planned and prioritised work. Line management of 3 other engineers, including one-to-one's, performance reviews, career planning etc.
+Neil worked with business stakeholders to define and prioritise upcoming projects.
+Neil sat on and contributed to the architecture committee.
+Notable technologies were: C#, SQL Server, Azure, Service Bus, Kubernetes, Docker, Pulumi, Salesforce, Bitbucket Pipelines.
+
+Vivid Travel - January 2019 - July 2019
+Vivid Travel was a bespoke tour operator, creating custom trips for discerning clients.
+Employed as a Senior Software Engineer. Head-hunted by former CTO to join the company.
+Worked on a number of operational improvement projects.
+Sadly, the business proved non-viable and shut down after a few months.
+Notable technologies where: C#, SQL, Azure, Salesforce.
+
+Travel Republic - January 2012 - January 2019
+Travel Republic is a large Online Travel Agent (OTA), part of dnata Group and Emirates Group.
+Employed as a Senior Software Engineer, promoted to Team Lead.
+Led a team of several other software engineers, focussing primarily on work for dnatatravel.com and Emirates Holidays, as well as for Travel Republic.
+Led the project to migrate from the old legacy dnatatravel.com to a new version as part of the Travel Republic website.
+Integrated to Sabre GDS system
+Integrated to new payment gateways
+Integrated to Emirates' middleware application.
+
+Cybit Positioning Solutions - February 2001 - January 2012
+This company was also known as Global Telematics, Thales, Thales Positioning Solutions, Cybit, and Masternaut during this time.
+Suppliers of Fleet Tracking hardware and software via GPS.
+Employed as a Senior Software Engineer (started as a Junior Software Engineer).
+Lead engineer on (then) biggest Fleet Tracking system in the UK.
+Created several other products from scratch.
+Dealt with highly-transaction data.
+
+Education:
+Wilson's School, Wallington.
+3 A-Levels, 1 AS Level
+9 GCSEs
+
+Personal Information:
+Address: 8 Rosehill Avenue, Sutton, SM1 3HG
+Tel: 07976 692949
+Email: cv@neildrinkall.com
+
+Hobbies and Interests:
+Neil loves playing the guitar, country walks and reading.
+Neil is married with 2 children.

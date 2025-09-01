@@ -3,5 +3,6 @@
 public enum State
 {
     WaitingForCommand,
-    WaitingForAnswer
+    WaitingForAnswer,
+    InChat
 }

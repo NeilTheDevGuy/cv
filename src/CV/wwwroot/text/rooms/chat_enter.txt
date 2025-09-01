@@ -1,0 +1,9 @@
+﻿You enter the The Chat room.
+
+Embedded in the walls around you are speakers. A low bass hum vibrates throughout the room. In the middle of the room a microphone dangles from the ceiling, at about head-height.
+
+A disembodied, soothing voice speaks: 
+
+"Welcome to the Chat Room. I am CV-GPT. Ask me anything about Neil, and I will answer to the best of my abilities. I may take a little while to respond, so please be patient."
+
+The voice pauses a moment before continuing, "If you wish to exit this room, simply type OPEN LOBBY to return to the Lobby."

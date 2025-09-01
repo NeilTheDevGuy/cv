@@ -2,8 +2,6 @@
 using CV.Domain.Commands;
 using CV.Domain.Enums;
 using CV.Domain.Rooms.Interfaces;
-using System.ComponentModel.DataAnnotations;
-using System.Runtime.CompilerServices;
 
 namespace CV.Application.Commands;
 
@@ -51,7 +49,8 @@ public class Open : ICommand
         {
             PreWriteStaticText = exitResponse?.PreWriteStaticText,
             PostWriteStaticText = enterResponse?.PostWriteStaticText,
-            SlowText = $"{exitResponse?.SlowText}{Environment.NewLine}{enterResponse?.SlowText}"
+            SlowText = $"{exitResponse?.SlowText}{Environment.NewLine}{enterResponse?.SlowText}",
+            PostTextImageUrl = enterResponse?.PostTextImageUrl
         };
 
         return response;

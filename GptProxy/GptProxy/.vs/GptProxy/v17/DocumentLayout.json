@@ -1,0 +1,323 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Code\\GptProxy\\GptProxy\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{874702F2-E528-46E3-BE0D-3387C778BAD9}|GptProxy.Infrastructure\\GptProxy.Infrastructure.csproj|c:\\code\\gptproxy\\gptproxy\\gptproxy.infrastructure\\services\\chatgptservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{874702F2-E528-46E3-BE0D-3387C778BAD9}|GptProxy.Infrastructure\\GptProxy.Infrastructure.csproj|solutionrelative:gptproxy.infrastructure\\services\\chatgptservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82BDF3FE-C4C7-477E-B032-CD29DD776C09}|GptProxy\\GptProxy.csproj|c:\\code\\gptproxy\\gptproxy\\gptproxy\\resources\\setupprompt_tp.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{82BDF3FE-C4C7-477E-B032-CD29DD776C09}|GptProxy\\GptProxy.csproj|solutionrelative:gptproxy\\resources\\setupprompt_tp.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DAD96F5-0A59-41A2-BE86-85180E0296EE}|GptProxy.Domain\\GptProxy.Domain.csproj|c:\\code\\gptproxy\\gptproxy\\gptproxy.domain\\enums\\usecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DAD96F5-0A59-41A2-BE86-85180E0296EE}|GptProxy.Domain\\GptProxy.Domain.csproj|solutionrelative:gptproxy.domain\\enums\\usecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82BDF3FE-C4C7-477E-B032-CD29DD776C09}|GptProxy\\GptProxy.csproj|c:\\code\\gptproxy\\gptproxy\\gptproxy\\controllers\\gptproxycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82BDF3FE-C4C7-477E-B032-CD29DD776C09}|GptProxy\\GptProxy.csproj|solutionrelative:gptproxy\\controllers\\gptproxycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CC8B920-DB01-4F61-9D4E-F079B346AD60}|GptProxy.Application\\GptProxy.Application.csproj|c:\\code\\gptproxy\\gptproxy\\gptproxy.application\\interfaces\\ichatgptservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8CC8B920-DB01-4F61-9D4E-F079B346AD60}|GptProxy.Application\\GptProxy.Application.csproj|solutionrelative:gptproxy.application\\interfaces\\ichatgptservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82BDF3FE-C4C7-477E-B032-CD29DD776C09}|GptProxy\\GptProxy.csproj|c:\\code\\gptproxy\\gptproxy\\gptproxy\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82BDF3FE-C4C7-477E-B032-CD29DD776C09}|GptProxy\\GptProxy.csproj|solutionrelative:gptproxy\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82BDF3FE-C4C7-477E-B032-CD29DD776C09}|GptProxy\\GptProxy.csproj|c:\\code\\gptproxy\\gptproxy\\gptproxy\\gptproxy.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{82BDF3FE-C4C7-477E-B032-CD29DD776C09}|GptProxy\\GptProxy.csproj|solutionrelative:gptproxy\\gptproxy.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82BDF3FE-C4C7-477E-B032-CD29DD776C09}|GptProxy\\GptProxy.csproj|c:\\code\\gptproxy\\gptproxy\\gptproxy\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{82BDF3FE-C4C7-477E-B032-CD29DD776C09}|GptProxy\\GptProxy.csproj|solutionrelative:gptproxy\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82BDF3FE-C4C7-477E-B032-CD29DD776C09}|GptProxy\\GptProxy.csproj|c:\\code\\gptproxy\\gptproxy\\gptproxy\\gptproxy.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{82BDF3FE-C4C7-477E-B032-CD29DD776C09}|GptProxy\\GptProxy.csproj|solutionrelative:gptproxy\\gptproxy.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DAD96F5-0A59-41A2-BE86-85180E0296EE}|GptProxy.Domain\\GptProxy.Domain.csproj|c:\\code\\gptproxy\\gptproxy\\gptproxy.domain\\gptproxy.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{9DAD96F5-0A59-41A2-BE86-85180E0296EE}|GptProxy.Domain\\GptProxy.Domain.csproj|solutionrelative:gptproxy.domain\\gptproxy.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 40,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:139:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:140:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:141:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:142:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:143:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:144:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:145:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:146:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:147:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:148:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:149:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:150:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:151:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:152:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:153:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:154:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:155:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:156:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:157:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:158:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:138:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SetupPrompt_TP.txt",
+              "DocumentMoniker": "C:\\Code\\GptProxy\\GptProxy\\GptProxy\\Resources\\SetupPrompt_TP.txt",
+              "RelativeDocumentMoniker": "GptProxy\\Resources\\SetupPrompt_TP.txt",
+              "ToolTip": "C:\\Code\\GptProxy\\GptProxy\\GptProxy\\Resources\\SetupPrompt_TP.txt",
+              "RelativeToolTip": "GptProxy\\Resources\\SetupPrompt_TP.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-07-31T16:51:53.976Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UseCase.cs",
+              "DocumentMoniker": "C:\\Code\\GptProxy\\GptProxy\\GptProxy.Domain\\Enums\\UseCase.cs",
+              "RelativeDocumentMoniker": "GptProxy.Domain\\Enums\\UseCase.cs",
+              "ToolTip": "C:\\Code\\GptProxy\\GptProxy\\GptProxy.Domain\\Enums\\UseCase.cs",
+              "RelativeToolTip": "GptProxy.Domain\\Enums\\UseCase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T15:39:53.438Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "GptProxy.http",
+              "DocumentMoniker": "C:\\Code\\GptProxy\\GptProxy\\GptProxy\\GptProxy.http",
+              "RelativeDocumentMoniker": "GptProxy\\GptProxy.http",
+              "ToolTip": "C:\\Code\\GptProxy\\GptProxy\\GptProxy\\GptProxy.http",
+              "RelativeToolTip": "GptProxy\\GptProxy.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2024-03-15T16:56:20.682Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "GptProxy.Domain.csproj",
+              "DocumentMoniker": "C:\\Code\\GptProxy\\GptProxy\\GptProxy.Domain\\GptProxy.Domain.csproj",
+              "RelativeDocumentMoniker": "GptProxy.Domain\\GptProxy.Domain.csproj",
+              "ToolTip": "C:\\Code\\GptProxy\\GptProxy\\GptProxy.Domain\\GptProxy.Domain.csproj",
+              "RelativeToolTip": "GptProxy.Domain\\GptProxy.Domain.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2024-03-15T16:49:11.391Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Code\\GptProxy\\GptProxy\\GptProxy\\Program.cs",
+              "RelativeDocumentMoniker": "GptProxy\\Program.cs",
+              "ToolTip": "C:\\Code\\GptProxy\\GptProxy\\GptProxy\\Program.cs",
+              "RelativeToolTip": "GptProxy\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-15T16:48:03.547Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GptProxyController.cs",
+              "DocumentMoniker": "C:\\Code\\GptProxy\\GptProxy\\GptProxy\\Controllers\\GptProxyController.cs",
+              "RelativeDocumentMoniker": "GptProxy\\Controllers\\GptProxyController.cs",
+              "ToolTip": "C:\\Code\\GptProxy\\GptProxy\\GptProxy\\Controllers\\GptProxyController.cs",
+              "RelativeToolTip": "GptProxy\\Controllers\\GptProxyController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-15T16:46:30.705Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ChatGptService.cs",
+              "DocumentMoniker": "C:\\Code\\GptProxy\\GptProxy\\GptProxy.Infrastructure\\Services\\ChatGptService.cs",
+              "RelativeDocumentMoniker": "GptProxy.Infrastructure\\Services\\ChatGptService.cs",
+              "ToolTip": "C:\\Code\\GptProxy\\GptProxy\\GptProxy.Infrastructure\\Services\\ChatGptService.cs",
+              "RelativeToolTip": "GptProxy.Infrastructure\\Services\\ChatGptService.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAYwBAAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-15T16:44:22.522Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "GptProxy.csproj",
+              "DocumentMoniker": "C:\\Code\\GptProxy\\GptProxy\\GptProxy\\GptProxy.csproj",
+              "RelativeDocumentMoniker": "GptProxy\\GptProxy.csproj",
+              "ToolTip": "C:\\Code\\GptProxy\\GptProxy\\GptProxy\\GptProxy.csproj",
+              "RelativeToolTip": "GptProxy\\GptProxy.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAB0AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2024-03-15T17:02:48.907Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Code\\GptProxy\\GptProxy\\GptProxy\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "GptProxy\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Code\\GptProxy\\GptProxy\\GptProxy\\Properties\\launchSettings.json",
+              "RelativeToolTip": "GptProxy\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2024-03-15T17:28:22.163Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IChatGptService.cs",
+              "DocumentMoniker": "C:\\Code\\GptProxy\\GptProxy\\GptProxy.Application\\Interfaces\\IChatGptService.cs",
+              "RelativeDocumentMoniker": "GptProxy.Application\\Interfaces\\IChatGptService.cs",
+              "ToolTip": "C:\\Code\\GptProxy\\GptProxy\\GptProxy.Application\\Interfaces\\IChatGptService.cs",
+              "RelativeToolTip": "GptProxy.Application\\Interfaces\\IChatGptService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-15T16:43:32.086Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

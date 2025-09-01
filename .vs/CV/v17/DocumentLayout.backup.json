@@ -1,0 +1,491 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Code\\CV\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D671F7E1-A39F-48CA-ABB0-BF6E91DEA104}|src\\CV.Domain\\CV.Domain.csproj|c:\\code\\cv\\src\\cv.domain\\settings\\gptproxysettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D671F7E1-A39F-48CA-ABB0-BF6E91DEA104}|src\\CV.Domain\\CV.Domain.csproj|solutionrelative:src\\cv.domain\\settings\\gptproxysettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1448B441-3124-4A45-9E01-6825A4BF7D6E}|src\\CV.Application\\CV.Application.csproj|c:\\code\\cv\\src\\cv.application\\rooms\\chat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1448B441-3124-4A45-9E01-6825A4BF7D6E}|src\\CV.Application\\CV.Application.csproj|solutionrelative:src\\cv.application\\rooms\\chat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D671F7E1-A39F-48CA-ABB0-BF6E91DEA104}|src\\CV.Domain\\CV.Domain.csproj|c:\\code\\cv\\src\\cv.domain\\enums\\room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D671F7E1-A39F-48CA-ABB0-BF6E91DEA104}|src\\CV.Domain\\CV.Domain.csproj|solutionrelative:src\\cv.domain\\enums\\room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78280647-850E-4E0E-9FD2-782A984E1AEB}|src\\CV.Infrastructure\\CV.Infrastructure.csproj|c:\\code\\cv\\src\\cv.infrastructure\\services\\gptproxyclientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{78280647-850E-4E0E-9FD2-782A984E1AEB}|src\\CV.Infrastructure\\CV.Infrastructure.csproj|solutionrelative:src\\cv.infrastructure\\services\\gptproxyclientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D671F7E1-A39F-48CA-ABB0-BF6E91DEA104}|src\\CV.Domain\\CV.Domain.csproj|c:\\code\\cv\\src\\cv.domain\\enums\\stateenum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D671F7E1-A39F-48CA-ABB0-BF6E91DEA104}|src\\CV.Domain\\CV.Domain.csproj|solutionrelative:src\\cv.domain\\enums\\stateenum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1448B441-3124-4A45-9E01-6825A4BF7D6E}|src\\CV.Application\\CV.Application.csproj|c:\\code\\cv\\src\\cv.application\\services\\stateservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1448B441-3124-4A45-9E01-6825A4BF7D6E}|src\\CV.Application\\CV.Application.csproj|solutionrelative:src\\cv.application\\services\\stateservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1448B441-3124-4A45-9E01-6825A4BF7D6E}|src\\CV.Application\\CV.Application.csproj|c:\\code\\cv\\src\\cv.application\\services\\commandparserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1448B441-3124-4A45-9E01-6825A4BF7D6E}|src\\CV.Application\\CV.Application.csproj|solutionrelative:src\\cv.application\\services\\commandparserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1448B441-3124-4A45-9E01-6825A4BF7D6E}|src\\CV.Application\\CV.Application.csproj|c:\\code\\cv\\src\\cv.application\\rooms\\workhistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1448B441-3124-4A45-9E01-6825A4BF7D6E}|src\\CV.Application\\CV.Application.csproj|solutionrelative:src\\cv.application\\rooms\\workhistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1448B441-3124-4A45-9E01-6825A4BF7D6E}|src\\CV.Application\\CV.Application.csproj|c:\\code\\cv\\src\\cv.application\\interfaces\\igptproxyclientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1448B441-3124-4A45-9E01-6825A4BF7D6E}|src\\CV.Application\\CV.Application.csproj|solutionrelative:src\\cv.application\\interfaces\\igptproxyclientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1448B441-3124-4A45-9E01-6825A4BF7D6E}|src\\CV.Application\\CV.Application.csproj|c:\\code\\cv\\src\\cv.application\\commands\\open.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1448B441-3124-4A45-9E01-6825A4BF7D6E}|src\\CV.Application\\CV.Application.csproj|solutionrelative:src\\cv.application\\commands\\open.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1448B441-3124-4A45-9E01-6825A4BF7D6E}|src\\CV.Application\\CV.Application.csproj|c:\\code\\cv\\src\\cv.application\\commands\\look.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1448B441-3124-4A45-9E01-6825A4BF7D6E}|src\\CV.Application\\CV.Application.csproj|solutionrelative:src\\cv.application\\commands\\look.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DD538E5-19F4-4FFF-BE97-F0B782B7B94B}|src\\CV\\CV.csproj|c:\\code\\cv\\src\\cv\\wwwroot\\css\\app.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{3DD538E5-19F4-4FFF-BE97-F0B782B7B94B}|src\\CV\\CV.csproj|solutionrelative:src\\cv\\wwwroot\\css\\app.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DD538E5-19F4-4FFF-BE97-F0B782B7B94B}|src\\CV\\CV.csproj|c:\\code\\cv\\src\\cv\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3DD538E5-19F4-4FFF-BE97-F0B782B7B94B}|src\\CV\\CV.csproj|solutionrelative:src\\cv\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DD538E5-19F4-4FFF-BE97-F0B782B7B94B}|src\\CV\\CV.csproj|c:\\code\\cv\\src\\cv\\pages\\index_old.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3DD538E5-19F4-4FFF-BE97-F0B782B7B94B}|src\\CV\\CV.csproj|solutionrelative:src\\cv\\pages\\index_old.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DD538E5-19F4-4FFF-BE97-F0B782B7B94B}|src\\CV\\CV.csproj|c:\\code\\cv\\src\\cv\\pages\\index.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3DD538E5-19F4-4FFF-BE97-F0B782B7B94B}|src\\CV\\CV.csproj|solutionrelative:src\\cv\\pages\\index.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D671F7E1-A39F-48CA-ABB0-BF6E91DEA104}|src\\CV.Domain\\CV.Domain.csproj|c:\\code\\cv\\src\\cv.domain\\commands\\commandresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D671F7E1-A39F-48CA-ABB0-BF6E91DEA104}|src\\CV.Domain\\CV.Domain.csproj|solutionrelative:src\\cv.domain\\commands\\commandresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DD538E5-19F4-4FFF-BE97-F0B782B7B94B}|src\\CV\\CV.csproj|c:\\code\\cv\\src\\cv\\wwwroot\\text\\rooms\\chat_enter.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{3DD538E5-19F4-4FFF-BE97-F0B782B7B94B}|src\\CV\\CV.csproj|solutionrelative:src\\cv\\wwwroot\\text\\rooms\\chat_enter.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DD538E5-19F4-4FFF-BE97-F0B782B7B94B}|src\\CV\\CV.csproj|c:\\code\\cv\\src\\cv\\wwwroot\\text\\logo.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{3DD538E5-19F4-4FFF-BE97-F0B782B7B94B}|src\\CV\\CV.csproj|solutionrelative:src\\cv\\wwwroot\\text\\logo.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DD538E5-19F4-4FFF-BE97-F0B782B7B94B}|src\\CV\\CV.csproj|c:\\code\\cv\\src\\cv\\wwwroot\\text\\intro.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{3DD538E5-19F4-4FFF-BE97-F0B782B7B94B}|src\\CV\\CV.csproj|solutionrelative:src\\cv\\wwwroot\\text\\intro.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DD538E5-19F4-4FFF-BE97-F0B782B7B94B}|src\\CV\\CV.csproj|c:\\code\\cv\\src\\cv\\wwwroot\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3DD538E5-19F4-4FFF-BE97-F0B782B7B94B}|src\\CV\\CV.csproj|solutionrelative:src\\cv\\wwwroot\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D671F7E1-A39F-48CA-ABB0-BF6E91DEA104}|src\\CV.Domain\\CV.Domain.csproj|c:\\code\\cv\\src\\cv.domain\\cv.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{D671F7E1-A39F-48CA-ABB0-BF6E91DEA104}|src\\CV.Domain\\CV.Domain.csproj|solutionrelative:src\\cv.domain\\cv.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1448B441-3124-4A45-9E01-6825A4BF7D6E}|src\\CV.Application\\CV.Application.csproj|c:\\code\\cv\\src\\cv.application\\rooms\\lobby.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1448B441-3124-4A45-9E01-6825A4BF7D6E}|src\\CV.Application\\CV.Application.csproj|solutionrelative:src\\cv.application\\rooms\\lobby.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DD538E5-19F4-4FFF-BE97-F0B782B7B94B}|src\\CV\\CV.csproj|c:\\code\\cv\\src\\cv\\wwwroot\\text\\objects\\door_chat.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{3DD538E5-19F4-4FFF-BE97-F0B782B7B94B}|src\\CV\\CV.csproj|solutionrelative:src\\cv\\wwwroot\\text\\objects\\door_chat.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DD538E5-19F4-4FFF-BE97-F0B782B7B94B}|src\\CV\\CV.csproj|c:\\code\\cv\\src\\cv\\wwwroot\\text\\rooms\\chat_exit.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{3DD538E5-19F4-4FFF-BE97-F0B782B7B94B}|src\\CV\\CV.csproj|solutionrelative:src\\cv\\wwwroot\\text\\rooms\\chat_exit.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DD538E5-19F4-4FFF-BE97-F0B782B7B94B}|src\\CV\\CV.csproj|c:\\code\\cv\\src\\cv\\wwwroot\\text\\rooms\\chat_look.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{3DD538E5-19F4-4FFF-BE97-F0B782B7B94B}|src\\CV\\CV.csproj|solutionrelative:src\\cv\\wwwroot\\text\\rooms\\chat_look.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DD538E5-19F4-4FFF-BE97-F0B782B7B94B}|src\\CV\\CV.csproj|c:\\code\\cv\\src\\cv\\wwwroot\\text\\objects\\experience_globalrelay.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{3DD538E5-19F4-4FFF-BE97-F0B782B7B94B}|src\\CV\\CV.csproj|solutionrelative:src\\cv\\wwwroot\\text\\objects\\experience_globalrelay.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 20,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Chat.cs",
+              "DocumentMoniker": "C:\\Code\\CV\\src\\CV.Application\\Rooms\\Chat.cs",
+              "RelativeDocumentMoniker": "src\\CV.Application\\Rooms\\Chat.cs",
+              "ToolTip": "C:\\Code\\CV\\src\\CV.Application\\Rooms\\Chat.cs",
+              "RelativeToolTip": "src\\CV.Application\\Rooms\\Chat.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-01T14:37:48.603Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IGptProxyClientService.cs",
+              "DocumentMoniker": "C:\\Code\\CV\\src\\CV.Application\\Interfaces\\IGptProxyClientService.cs",
+              "RelativeDocumentMoniker": "src\\CV.Application\\Interfaces\\IGptProxyClientService.cs",
+              "ToolTip": "C:\\Code\\CV\\src\\CV.Application\\Interfaces\\IGptProxyClientService.cs",
+              "RelativeToolTip": "src\\CV.Application\\Interfaces\\IGptProxyClientService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAUAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-15T17:14:59.946Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CommandParserService.cs",
+              "DocumentMoniker": "C:\\Code\\CV\\src\\CV.Application\\Services\\CommandParserService.cs",
+              "RelativeDocumentMoniker": "src\\CV.Application\\Services\\CommandParserService.cs",
+              "ToolTip": "C:\\Code\\CV\\src\\CV.Application\\Services\\CommandParserService.cs",
+              "RelativeToolTip": "src\\CV.Application\\Services\\CommandParserService.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAwC4AAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-01T14:45:25.29Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Look.cs",
+              "DocumentMoniker": "C:\\Code\\CV\\src\\CV.Application\\Commands\\Look.cs",
+              "RelativeDocumentMoniker": "src\\CV.Application\\Commands\\Look.cs",
+              "ToolTip": "C:\\Code\\CV\\src\\CV.Application\\Commands\\Look.cs",
+              "RelativeToolTip": "src\\CV.Application\\Commands\\Look.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2023-03-24T13:47:18.535Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Open.cs",
+              "DocumentMoniker": "C:\\Code\\CV\\src\\CV.Application\\Commands\\Open.cs",
+              "RelativeDocumentMoniker": "src\\CV.Application\\Commands\\Open.cs",
+              "ToolTip": "C:\\Code\\CV\\src\\CV.Application\\Commands\\Open.cs",
+              "RelativeToolTip": "src\\CV.Application\\Commands\\Open.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-01T15:06:52.521Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "WorkHistory.cs",
+              "DocumentMoniker": "C:\\Code\\CV\\src\\CV.Application\\Rooms\\WorkHistory.cs",
+              "RelativeDocumentMoniker": "src\\CV.Application\\Rooms\\WorkHistory.cs",
+              "ToolTip": "C:\\Code\\CV\\src\\CV.Application\\Rooms\\WorkHistory.cs",
+              "RelativeToolTip": "src\\CV.Application\\Rooms\\WorkHistory.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAAABoAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2023-03-24T13:33:11.981Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GptProxyClientService.cs",
+              "DocumentMoniker": "C:\\Code\\CV\\src\\CV.Infrastructure\\Services\\GptProxyClientService.cs",
+              "RelativeDocumentMoniker": "src\\CV.Infrastructure\\Services\\GptProxyClientService.cs",
+              "ToolTip": "C:\\Code\\CV\\src\\CV.Infrastructure\\Services\\GptProxyClientService.cs",
+              "RelativeToolTip": "src\\CV.Infrastructure\\Services\\GptProxyClientService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-15T17:14:37.292Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "StateService.cs",
+              "DocumentMoniker": "C:\\Code\\CV\\src\\CV.Application\\Services\\StateService.cs",
+              "RelativeDocumentMoniker": "src\\CV.Application\\Services\\StateService.cs",
+              "ToolTip": "C:\\Code\\CV\\src\\CV.Application\\Services\\StateService.cs",
+              "RelativeToolTip": "src\\CV.Application\\Services\\StateService.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwBwAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-01T14:58:25.422Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "StateEnum.cs",
+              "DocumentMoniker": "C:\\Code\\CV\\src\\CV.Domain\\Enums\\StateEnum.cs",
+              "RelativeDocumentMoniker": "src\\CV.Domain\\Enums\\StateEnum.cs",
+              "ToolTip": "C:\\Code\\CV\\src\\CV.Domain\\Enums\\StateEnum.cs",
+              "RelativeToolTip": "src\\CV.Domain\\Enums\\StateEnum.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-01T14:43:19.473Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Room.cs",
+              "DocumentMoniker": "C:\\Code\\CV\\src\\CV.Domain\\Enums\\Room.cs",
+              "RelativeDocumentMoniker": "src\\CV.Domain\\Enums\\Room.cs",
+              "ToolTip": "C:\\Code\\CV\\src\\CV.Domain\\Enums\\Room.cs",
+              "RelativeToolTip": "src\\CV.Domain\\Enums\\Room.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-01T15:02:15.417Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GptProxySettings.cs",
+              "DocumentMoniker": "C:\\Code\\CV\\src\\CV.Domain\\Settings\\GptProxySettings.cs",
+              "RelativeDocumentMoniker": "src\\CV.Domain\\Settings\\GptProxySettings.cs",
+              "ToolTip": "C:\\Code\\CV\\src\\CV.Domain\\Settings\\GptProxySettings.cs",
+              "RelativeToolTip": "src\\CV.Domain\\Settings\\GptProxySettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-27T11:25:58.263Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "app.css",
+              "DocumentMoniker": "C:\\Code\\CV\\src\\CV\\wwwroot\\css\\app.css",
+              "RelativeDocumentMoniker": "src\\CV\\wwwroot\\css\\app.css",
+              "ToolTip": "C:\\Code\\CV\\src\\CV\\wwwroot\\css\\app.css",
+              "RelativeToolTip": "src\\CV\\wwwroot\\css\\app.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2024-03-27T16:42:11.672Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Code\\CV\\src\\CV\\Program.cs",
+              "RelativeDocumentMoniker": "src\\CV\\Program.cs",
+              "ToolTip": "C:\\Code\\CV\\src\\CV\\Program.cs",
+              "RelativeToolTip": "src\\CV\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-01T14:53:14.249Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Index_old.razor",
+              "DocumentMoniker": "C:\\Code\\CV\\src\\CV\\Pages\\Index_old.razor",
+              "RelativeDocumentMoniker": "src\\CV\\Pages\\Index_old.razor",
+              "ToolTip": "C:\\Code\\CV\\src\\CV\\Pages\\Index_old.razor",
+              "RelativeToolTip": "src\\CV\\Pages\\Index_old.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-03-01T16:41:22.604Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Index.razor",
+              "DocumentMoniker": "C:\\Code\\CV\\src\\CV\\Pages\\Index.razor",
+              "RelativeDocumentMoniker": "src\\CV\\Pages\\Index.razor",
+              "ToolTip": "C:\\Code\\CV\\src\\CV\\Pages\\Index.razor",
+              "RelativeToolTip": "src\\CV\\Pages\\Index.razor",
+              "ViewState": "AgIAAFcAAAAAAAAAAAAAAGwAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-03-27T16:41:53.682Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "chat_enter.txt",
+              "DocumentMoniker": "C:\\Code\\CV\\src\\CV\\wwwroot\\text\\rooms\\chat_enter.txt",
+              "RelativeDocumentMoniker": "src\\CV\\wwwroot\\text\\rooms\\chat_enter.txt",
+              "ToolTip": "C:\\Code\\CV\\src\\CV\\wwwroot\\text\\rooms\\chat_enter.txt",
+              "RelativeToolTip": "src\\CV\\wwwroot\\text\\rooms\\chat_enter.txt",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAB7AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2024-03-01T14:39:30.502Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Code\\CV\\src\\CV\\wwwroot\\appsettings.json",
+              "RelativeDocumentMoniker": "src\\CV\\wwwroot\\appsettings.json",
+              "ToolTip": "C:\\Code\\CV\\src\\CV\\wwwroot\\appsettings.json",
+              "RelativeToolTip": "src\\CV\\wwwroot\\appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAA7AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2024-03-15T15:12:30.138Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "CV.Domain.csproj",
+              "DocumentMoniker": "C:\\Code\\CV\\src\\CV.Domain\\CV.Domain.csproj",
+              "RelativeDocumentMoniker": "src\\CV.Domain\\CV.Domain.csproj",
+              "ToolTip": "C:\\Code\\CV\\src\\CV.Domain\\CV.Domain.csproj",
+              "RelativeToolTip": "src\\CV.Domain\\CV.Domain.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2024-03-27T11:25:38.783Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CommandResponse.cs",
+              "DocumentMoniker": "C:\\Code\\CV\\src\\CV.Domain\\Commands\\CommandResponse.cs",
+              "RelativeDocumentMoniker": "src\\CV.Domain\\Commands\\CommandResponse.cs",
+              "ToolTip": "C:\\Code\\CV\\src\\CV.Domain\\Commands\\CommandResponse.cs",
+              "RelativeToolTip": "src\\CV.Domain\\Commands\\CommandResponse.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAuwAcAAAASAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-27T15:17:06.728Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "intro.txt",
+              "DocumentMoniker": "C:\\Code\\CV\\src\\CV\\wwwroot\\text\\intro.txt",
+              "RelativeDocumentMoniker": "src\\CV\\wwwroot\\text\\intro.txt",
+              "ToolTip": "C:\\Code\\CV\\src\\CV\\wwwroot\\text\\intro.txt",
+              "RelativeToolTip": "src\\CV\\wwwroot\\text\\intro.txt",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2024-03-27T14:35:33.332Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "logo.txt",
+              "DocumentMoniker": "C:\\Code\\CV\\src\\CV\\wwwroot\\text\\logo.txt",
+              "RelativeDocumentMoniker": "src\\CV\\wwwroot\\text\\logo.txt",
+              "ToolTip": "C:\\Code\\CV\\src\\CV\\wwwroot\\text\\logo.txt",
+              "RelativeToolTip": "src\\CV\\wwwroot\\text\\logo.txt",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2024-03-27T14:43:45.466Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Lobby.cs",
+              "DocumentMoniker": "C:\\Code\\CV\\src\\CV.Application\\Rooms\\Lobby.cs",
+              "RelativeDocumentMoniker": "src\\CV.Application\\Rooms\\Lobby.cs",
+              "ToolTip": "C:\\Code\\CV\\src\\CV.Application\\Rooms\\Lobby.cs",
+              "RelativeToolTip": "src\\CV.Application\\Rooms\\Lobby.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAAADIAAAA+AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-01T15:01:57.636Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "chat_exit.txt",
+              "DocumentMoniker": "C:\\Code\\CV\\src\\CV\\wwwroot\\text\\rooms\\chat_exit.txt",
+              "RelativeDocumentMoniker": "src\\CV\\wwwroot\\text\\rooms\\chat_exit.txt",
+              "ToolTip": "C:\\Code\\CV\\src\\CV\\wwwroot\\text\\rooms\\chat_exit.txt",
+              "RelativeToolTip": "src\\CV\\wwwroot\\text\\rooms\\chat_exit.txt",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAApAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2024-03-01T14:42:43.978Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "chat_look.txt",
+              "DocumentMoniker": "C:\\Code\\CV\\src\\CV\\wwwroot\\text\\rooms\\chat_look.txt",
+              "RelativeDocumentMoniker": "src\\CV\\wwwroot\\text\\rooms\\chat_look.txt",
+              "ToolTip": "C:\\Code\\CV\\src\\CV\\wwwroot\\text\\rooms\\chat_look.txt",
+              "RelativeToolTip": "src\\CV\\wwwroot\\text\\rooms\\chat_look.txt",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAACyAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2024-03-01T14:42:36.131Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "door_chat.txt",
+              "DocumentMoniker": "C:\\Code\\CV\\src\\CV\\wwwroot\\text\\objects\\door_chat.txt",
+              "RelativeDocumentMoniker": "src\\CV\\wwwroot\\text\\objects\\door_chat.txt",
+              "ToolTip": "C:\\Code\\CV\\src\\CV\\wwwroot\\text\\objects\\door_chat.txt",
+              "RelativeToolTip": "src\\CV\\wwwroot\\text\\objects\\door_chat.txt",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAIAAAAjAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2024-03-01T15:03:07.202Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "experience_globalrelay.txt",
+              "DocumentMoniker": "C:\\Code\\CV\\src\\CV\\wwwroot\\text\\objects\\experience_globalrelay.txt",
+              "RelativeDocumentMoniker": "src\\CV\\wwwroot\\text\\objects\\experience_globalrelay.txt",
+              "ToolTip": "C:\\Code\\CV\\src\\CV\\wwwroot\\text\\objects\\experience_globalrelay.txt",
+              "RelativeToolTip": "src\\CV\\wwwroot\\text\\objects\\experience_globalrelay.txt",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2023-03-24T15:00:55.22Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

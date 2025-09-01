@@ -43,6 +43,12 @@ public class Lobby : IRoom
             await _textDownloaderService.GetText("objects/door_experience.txt"),
             ObjectTextType.Slow,
             new List<string> { "Work History", "Work History Door", "Work", "Work Door", "History", "History Door" }));
+
+        _doors.Add(new Door(
+            Room.Chat.ToString(),
+            await _textDownloaderService.GetText("objects/door_chat.txt"),
+            ObjectTextType.Slow,
+            new List<string> { "Chat", "Chat Room", "ChatRoom" }));
     }
 
     public async Task<CommandResponse> Look()
